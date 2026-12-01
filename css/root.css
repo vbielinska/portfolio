@@ -1,5 +1,6 @@
 :root {
   --section-padding: clamp(1.5rem, 4vw, 3rem);
+  
   --color-page-background: #FCFBF9;
   --color-card-background: #FFFFFF;
   --color-soft-outline: #C8DADD;
