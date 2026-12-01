@@ -229,6 +229,7 @@
 
   .social-links {
     display: flex;
+    align-items: baseline;
     flex-wrap: wrap;
     gap: 1.25rem;
     margin-top: 1rem;
