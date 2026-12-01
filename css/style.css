@@ -190,12 +190,6 @@ p {
   text-align: left;
 }
 
-.availability span {
-  width: 0.45rem;
-  height: 0.45rem;
-  border-radius: 50%;
-  background: #6D9B7A;
-}
 
 .hero-role {
   margin-top: 0.85rem;
@@ -269,14 +263,6 @@ p {
   padding: var(--section-padding) var(--section-padding) 0.35rem;
 }
 
-.eyebrow {
-  margin-bottom: 0.7rem;
-  color: var(--color-link-hover);
-  font-size: 0.75rem;
-  font-weight: 650;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
 
 .page-heading > p:last-child {
   max-width: 62ch;
@@ -316,37 +302,6 @@ p {
 .about-copy strong {
   color: var(--color-link-hover);
   font-weight: 600;
-}
-
-
-.summary-row {
-  display: grid;
-  grid-template-columns: 2rem minmax(0, 1fr);
-  gap: 0.8rem;
-  align-items: start;
-}
-
-.summary-mark {
-  color: var(--color-link-hover);
-  font-size: 0.7rem;
-  font-weight: 650;
-  letter-spacing: 0.04em;
-}
-
-.summary-row p,
-.summary-row strong,
-.summary-row p span {
-  display: block;
-}
-
-.summary-row strong {
-  color: var(--color-primary-text);
-  font-size: 0.9rem;
-}
-
-.summary-row p span {
-  margin-top: 0.2rem;
-  font-size: 0.82rem;
 }
 
 /* 6. Projects page layout */
@@ -524,15 +479,6 @@ p {
     gap: 1.5rem;
     padding: 1.5rem;
   }
-
-  .profile-summary {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .summary-row {
-    grid-template-columns: 1fr;
-    gap: 0.4rem;
-  }
 }
 
 @media (max-width: 620px) {
@@ -584,14 +530,6 @@ p {
 
   .page-heading {
     padding-top: 0.4rem;
-  }
-
-  .profile-summary {
-    grid-template-columns: 1fr;
-  }
-
-  .summary-row {
-    grid-template-columns: 2rem minmax(0, 1fr);
   }
 
   .contact-layout {
