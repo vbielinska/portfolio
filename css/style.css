@@ -1,3 +1,4 @@
+
 @layer reset, base, accessibility, layout, components, pages, responsive;
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
@@ -413,7 +414,7 @@
     grid-template-columns: 2rem minmax(0, 1fr) auto;
     gap: 0.75rem 1rem;
     align-items: start;
-    padding-block: 1.25rem;
+    padding-block: 1.35rem;
     border-bottom: 1px solid var(--color-soft-outline);
   }
 
@@ -421,15 +422,17 @@
     padding-top: 0.2rem;
     color: var(--color-secondary-text);
     font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
   }
 
   .project-details {
-    padding: 0;
+    min-width: 0;
   }
 
   .project-details h3 {
     font-size: 1.05rem;
     font-weight: 600;
+    overflow-wrap: anywhere;
   }
 
   .project-details > p {
@@ -464,12 +467,14 @@
     flex-wrap: wrap;
     gap: 0.5rem 1.1rem;
     align-self: center;
+    justify-content: flex-end;
   }
 
   .project-actions a {
     color: var(--color-link-hover);
     font-size: 0.84rem;
     font-weight: 600;
+    white-space: nowrap;
   }
 
   .project-actions a:hover {
@@ -551,8 +556,14 @@
       gap: 0.6rem 0.75rem;
     }
 
+    .project-details {
+      min-width: 0;
+    }
+
     .project-entry .project-actions {
       grid-column: 2;
+      justify-content: flex-start;
+      padding-top: 0.15rem;
     }
 
     .contact-fields-row {
